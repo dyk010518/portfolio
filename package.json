@@ -35,5 +35,8 @@
   },
   "browser": {
     "child_process": false
+  },
+  "engines": {
+    "node": "26.x"
   }
 }
